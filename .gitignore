@@ -1,0 +1,8 @@
+.DS_Store
+*.xcodeproj/
+build/
+dist/
+*.dylib
+*.ipa
+Packages/CDNCore/.build/
+Packages/CDNCore/.swiftpm/

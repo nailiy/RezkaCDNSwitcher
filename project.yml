@@ -1,0 +1,41 @@
+name: RezkaCDNSwitcher
+options:
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+
+packages:
+  CDNCore:
+    path: Packages/CDNCore
+
+targets:
+  RezkaCDNSwitcher:
+    type: library.dynamic
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: Dylib/Sources
+    dependencies:
+      - package: CDNCore
+        product: CDNCore
+      - sdk: Foundation.framework
+      - sdk: UIKit.framework
+      - sdk: SwiftUI.framework
+      - sdk: AVFoundation.framework
+    settings:
+      base:
+        PRODUCT_NAME: RezkaCDNSwitcher
+        EXECUTABLE_PREFIX: ""
+        EXECUTABLE_EXTENSION: dylib
+        MACH_O_TYPE: mh_dylib
+        LD_DYLIB_INSTALL_NAME: "@rpath/RezkaCDNSwitcher.dylib"
+        SWIFT_VERSION: "6.0"
+        DEFINES_MODULE: "YES"
+        SKIP_INSTALL: "NO"
+        ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES: "NO"
+        DEAD_CODE_STRIPPING: "NO"
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: ""
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGN_IDENTITY: ""

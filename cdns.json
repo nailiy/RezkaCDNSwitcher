@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-29T03:22:04Z",
+  "nodes": [
+    {
+      "host": "blue.voidviral.org",
+      "name": "Blue CDN",
+      "shortName": "Blue",
+      "region": "США",
+      "colorKey": "blue"
+    },
+    {
+      "host": "crimson.voidviral.org",
+      "name": "Crimson CDN",
+      "shortName": "Crimson",
+      "region": "США",
+      "colorKey": "red"
+    },
+    {
+      "host": "emerald.voidviral.org",
+      "name": "Emerald CDN",
+      "shortName": "Emerald",
+      "region": "США",
+      "colorKey": "green"
+    },
+    {
+      "host": "green.voidviral.org",
+      "name": "Green CDN",
+      "shortName": "Green",
+      "region": "США",
+      "colorKey": "green"
+    },
+    {
+      "host": "indigo.voidviral.org",
+      "name": "Indigo CDN",
+      "shortName": "Indigo",
+      "region": "США",
+      "colorKey": "purple"
+    },
+    {
+      "host": "lilac.voidviral.org",
+      "name": "Lilac CDN",
+      "shortName": "Lilac",
+      "region": "США",
+      "colorKey": "purple"
+    },
+    {
+      "host": "maroon.voidviral.org",
+      "name": "Maroon CDN",
+      "shortName": "Maroon",
+      "region": "США",
+      "colorKey": "red"
+    },
+    {
+      "host": "orange.voidviral.org",
+      "name": "Orange CDN",
+      "shortName": "Orange",
+      "region": "США",
+      "colorKey": "orange"
+    },
+    {
+      "host": "red.voidviral.org",
+      "name": "Red CDN",
+      "shortName": "Red",
+      "region": "США",
+      "colorKey": "red"
+    },
+    {
+      "host": "scarlet.voidviral.org",
+      "name": "Scarlet CDN",
+      "shortName": "Scarlet",
+      "region": "США",
+      "colorKey": "red"
+    },
+    {
+      "host": "vermilion.voidviral.org",
+      "name": "Vermilion CDN",
+      "shortName": "Vermilion",
+      "region": "США",
+      "colorKey": "red"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+name: Update Live CDNs (Hourly)
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-cdns:
+    name: Scan voidviral.org CDN nodes and update cdns.json
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Scan live CDN nodes
+        run: python3 scripts/update_cdns.py
+
+      - name: Commit updated cdns.json if changed
+        run: |
+          if git diff --quiet cdns.json; then
+            echo "cdns.json unchanged — skipping commit."
+            exit 0
+          fi
+          git config user.name "nailiy"
+          git config user.email "60411935+nailiy@users.noreply.github.com"
+          git add cdns.json
+          git commit -m "Auto-update live CDN nodes in cdns.json"
+          git push
