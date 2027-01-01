@@ -154,17 +154,32 @@ public final class SwizzleBridge: NSObject {
         }
 
         var config = UIButton.Configuration.filled()
-        config.title = "CDN"
-        config.image = UIImage(systemName: "network")
-        config.imagePadding = 4
+        var titleAttr = AttributedString("CDN")
+        titleAttr.font = .systemFont(ofSize: 13, weight: .semibold)
+        titleAttr.foregroundColor = .white
+        config.attributedTitle = titleAttr
+
+        let symbolCfg = UIImage.SymbolConfiguration(pointSize: 13, weight: .semibold)
+        let whiteGlobe = UIImage(systemName: "network", withConfiguration: symbolCfg)?
+            .withTintColor(.white, renderingMode: .alwaysOriginal)
+        config.image = whiteGlobe
+        config.imagePadding = 5
         config.cornerStyle = .capsule
-        config.buttonSize = .mini
+        config.contentInsets = NSDirectionalEdgeInsets(top: 6, leading: 11, bottom: 6, trailing: 12)
         config.baseBackgroundColor = .systemBlue
         config.baseForegroundColor = .white
 
         let btn = UIButton(configuration: config, primaryAction: action)
+        btn.tintColor = .white
+        btn.sizeToFit()
+
         let item = UIBarButtonItem(customView: btn)
         item.tag = cdnButtonTag
+
+        // iOS 26 Liquid Glass: hide the outer shared glass container so the blue pill has no double border
+        if item.responds(to: NSSelectorFromString("setHidesSharedBackground:")) {
+            item.setValue(true, forKey: "hidesSharedBackground")
+        }
         return item
     }
 
