@@ -1,9 +1,9 @@
 # RezkaCDNSwitcher — плагин (.dylib) выбора CDN для HDRezka (iOS)
 
 **Скачать последнюю сборку прямо на iPhone:**
-[RezkaCDNSwitcher.dylib (прямая ссылка)](https://github.com/nailiy/RezkaCDNSwitcher/releases/latest/download/RezkaCDNSwitcher.dylib) • [Все релизы](https://github.com/nailiy/RezkaCDNSwitcher/releases)
+[RezkaCDNSwitcher.dylib (прямая ссылка)](https://github.com/nailiy/RezkaCDNSwitcher/releases/latest/download/RezkaCDNSwitcher.dylib) • [Все релизы](https://github.com/nailiy/RezkaCDNSwitcher/releases) • [Приложение HDRezka для iOS (Telegram)](https://t.me/apphdrios)
 
-Лёгкий нативный `.dylib` (`arm64`, iOS 16+) для вшивания в `HDRezka.ipa`:
+Лёгкий нативный `.dylib` (`arm64`, iOS 16+) для вшивания в [HDRezka.ipa](https://t.me/apphdrios):
 - Перехватывает видеопотоки `HDRezka` (`NSURLSession`, `AVURLAsset`, `AVPlayerItem`, `CustomAVAssetResourceLoaderDelegate` HLS `.m3u8` и ссылки для **Infuse**) и на лету перенаправляет `voidviral.org` / `*.voidviral.org` на выбранный быстрый зарубежный узел.
 - Добавляет синюю кнопку **`🌐 CDN`** в левый верхний угол вкладки **Профиль** внутри `HDRezka`.
 - **Автообновление списка узлов:** GitHub Actions каждый час сканирует `*.voidviral.org` и обновляет `cdns.json` (добавляет новые живые узлы и убирает упавшие).
