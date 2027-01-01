@@ -63,12 +63,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG="v$(date -u +%Y.%m.%d)-${GITHUB_RUN_NUMBER}"
+          TAG="v1.0.${GITHUB_RUN_NUMBER}"
           SHORT_SHA="${GITHUB_SHA::7}"
           COMMIT_MSG="$(git log -1 --pretty=%s)"
           SIZE="$(ls -lh dist/RezkaCDNSwitcher.dylib | awk '{print $5}')"
           NOTES="Автосборка \`RezkaCDNSwitcher.dylib\` (iOS \`arm64\`, ${SIZE}).
 
+          - **Версия:** \`${TAG}\`
           - **Коммит:** \`${SHORT_SHA}\` — ${COMMIT_MSG}
           - **Прямая ссылка для iPhone (GBox):** https://github.com/${GITHUB_REPOSITORY}/releases/latest/download/RezkaCDNSwitcher.dylib"
 
