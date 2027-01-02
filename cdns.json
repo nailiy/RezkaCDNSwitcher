@@ -1,82 +1,82 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T23:05:04Z",
+  "updated_at": "2027-01-02T04:18:41Z",
   "nodes": [
     {
       "host": "blue.voidviral.org",
       "name": "Blue CDN",
       "shortName": "Blue",
-      "region": "Зарубежный",
+      "region": "США",
       "colorKey": "blue"
     },
     {
       "host": "crimson.voidviral.org",
       "name": "Crimson CDN",
       "shortName": "Crimson",
-      "region": "Зарубежный",
+      "region": "США",
       "colorKey": "red"
     },
     {
       "host": "emerald.voidviral.org",
       "name": "Emerald CDN",
       "shortName": "Emerald",
-      "region": "Зарубежный",
+      "region": "США",
       "colorKey": "green"
     },
     {
       "host": "green.voidviral.org",
       "name": "Green CDN",
       "shortName": "Green",
-      "region": "Зарубежный",
+      "region": "США",
       "colorKey": "green"
     },
     {
       "host": "indigo.voidviral.org",
       "name": "Indigo CDN",
       "shortName": "Indigo",
-      "region": "Зарубежный",
+      "region": "США",
       "colorKey": "purple"
     },
     {
       "host": "lilac.voidviral.org",
       "name": "Lilac CDN",
       "shortName": "Lilac",
-      "region": "Зарубежный",
+      "region": "США",
       "colorKey": "purple"
     },
     {
       "host": "maroon.voidviral.org",
       "name": "Maroon CDN",
       "shortName": "Maroon",
-      "region": "Зарубежный",
+      "region": "США",
       "colorKey": "red"
     },
     {
       "host": "orange.voidviral.org",
       "name": "Orange CDN",
       "shortName": "Orange",
-      "region": "Зарубежный",
+      "region": "США",
       "colorKey": "orange"
     },
     {
       "host": "red.voidviral.org",
       "name": "Red CDN",
       "shortName": "Red",
-      "region": "Зарубежный",
+      "region": "США",
       "colorKey": "red"
     },
     {
       "host": "scarlet.voidviral.org",
       "name": "Scarlet CDN",
       "shortName": "Scarlet",
-      "region": "Зарубежный",
+      "region": "США",
       "colorKey": "red"
     },
     {
       "host": "vermilion.voidviral.org",
       "name": "Vermilion CDN",
       "shortName": "Vermilion",
-      "region": "Зарубежный",
+      "region": "США",
       "colorKey": "red"
     }
   ]
